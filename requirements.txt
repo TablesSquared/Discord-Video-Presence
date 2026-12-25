@@ -1,0 +1,3 @@
+opencv-python>=4.8
+pypresence>=4.3
+tqdm>=4.60
